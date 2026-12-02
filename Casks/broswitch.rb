@@ -1,6 +1,6 @@
 cask "broswitch" do
-  version "0.1.0,10"
-  sha256 "fde8ca70a1f6942f452d5f51a6b1bc334ebdfa8235fe661c79deac55a217b062"
+  version "1.0.0,14"
+  sha256 "74aad5e53249d2c0c174177a254175ecd102789f6fda82f053c2cdb7c6559450"
 
   url "https://broswitch.com/beta/BroSwitch-#{version.csv.first}-#{version.csv.second}.dmg"
   name "BroSwitch"
